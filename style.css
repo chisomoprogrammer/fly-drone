@@ -1,0 +1,47 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#banner {
+    width: 100%;
+    height: 100vh;
+    position: relative;
+    overflow: hidden; 
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url(pic.jpeg);
+    background-size: cover;
+    background-position: center;
+}
+
+#drone-box {
+    margin: 150px auto;
+    width: 200px;
+    position: relative;
+    transition: 0.1s ease-out;
+}
+
+.drone-pic {
+    width: 100%;
+}
+
+.left-pic, .right-pic {
+    width: 80px;
+    top: 0;
+    position: absolute;
+    animation: rotation 0.1s linear infinite; 
+}
+
+.left-pic {
+    left: -11px;
+}
+
+.right-pic {
+    right: -11px;
+}
+
+@keyframes rotation {
+    100% {
+        transform: rotate(360deg);
+    }
+}
